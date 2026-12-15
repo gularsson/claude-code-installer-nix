@@ -7,15 +7,15 @@
     self,
     nixpkgs,
   }: let
-    version = "2.1.346"; # auto-updated
+    version = "2.1.347"; # auto-updated
     platforms = {
       "x86_64-linux" = {
         platform = "linux-x64";
-        hash = "sha256-t2377RtzdRpUhbuNROoVMlhUkJrIIBCncUO2IQwiDQY="; # auto-updated
+        hash = "sha256-Tk7qmUym62hKwWG4l+GHGqKG2QC1fNegqBPJbNw5T7k="; # auto-updated
       };
       "aarch64-linux" = {
         platform = "linux-arm64";
-        hash = "sha256-2l5aK4hsXRMizq638YcAf3+0O+1UIOVw2N5/E20vnvs="; # auto-updated
+        hash = "sha256-3kvDXbmLT+Cev7Iu9AWqL3E7b7UXiVQLgq+Q12XDSHQ="; # auto-updated
       };
     };
     bucket = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases";
